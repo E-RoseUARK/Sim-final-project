@@ -344,7 +344,7 @@ class MfgCell(parent: ModelElement, val cfg: CellConfig): ProcessModel(parent, c
                 val shell = Shell(this@Order,s)
                 s.shell = shell
                 activate(shell.shellProcess)
-                if (cfg.lineRule == "Shared FIFO" || cfg.lineRule == "Shared SPT"){
+                if (cfg.lineRule == "SHARED_FIFO" || cfg.lineRule == "SHARED_SPT"){
                     val kit = Kit(s)
                     activate(kit.kitProcess)
                 } else{
