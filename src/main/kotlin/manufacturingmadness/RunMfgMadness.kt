@@ -1,4 +1,0 @@
-package manufacturingmadness
-
-class RunMfgMadness {
-}
